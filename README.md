@@ -1,2 +1,2 @@
 # Tarot-webapp
-Mixing numerology and tarot s
+Mixing numerology and tarot
